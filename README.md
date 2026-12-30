@@ -1,8 +1,6 @@
 # ClauseIQHybrid-Rag-Contract-Intelligence-System
 RAG-based contract analysis notebook using PyPDFLoader, FAISS + BM25 hybrid retrieval, CrossEncoder reranking, and Gemini for clause Q&amp;A, comparison, risk flags, and reports.
 
-# ClauseIQ — RAG-Based Contract Analysis System
-
 A Google Colab notebook pipeline for analyzing multi-document contract PDFs using hybrid retrieval (BM25 + FAISS), cross-encoder reranking, and Gemini-backed grounded Q&A, alongside clause checklists, heuristic risk flags, side-by-side comparisons, and downloadable Markdown reports.
 
 ## Ingestion & Indexing
